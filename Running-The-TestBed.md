@@ -19,9 +19,10 @@ Insert the USB stick into the Gotek DUT.
 
 #### TestBed
 
-Program with the `FF.hex` file, either by USB-TTL
-serial adapter or by ST/Link.  Examples of each for Linux are given in
-the `flash` and `ocd` targets of the Makefile.
+[Build the firmware](Building-The-Firmware) and then program the
+TestBed with the `FF.hex` file, either by USB-TTL serial adapter or by
+ST/Link.  Examples of each for Linux are given in the `flash` and
+`ocd` targets of the Makefile.
 
 Configure jumpers as shown in [Modifying A Gotek](Modifying-A-Gotek).
 
@@ -43,10 +44,9 @@ and this can also be used for powering the TestBed. Connect to the **5V**,
 <a href="https://raw.githubusercontent.com/wiki/keirf/FF_TestBed/assets/operation.jpg"><img width="30%" align="left" src="https://raw.githubusercontent.com/wiki/keirf/FF_TestBed/assets/operation.jpg"></a>
 
 Tests will now start as soon as the TestBed is powered on. You can collect
-serial logs from the USB-TTL adapter at 3Mbaud. An example is given for
-Linux by the `serial` target of the Makefile.
+serial output from the USB-TTL adapter at 3Mbaud.
 
-Press any key at the serial terminal to reset the TestBed.
+Sending a byte via serial resets the TestBed.
 
 On Linux you may additionally log to a file in the usual way, for example:
 ```
