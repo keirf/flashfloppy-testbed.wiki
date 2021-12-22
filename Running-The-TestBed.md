@@ -31,7 +31,7 @@ Configure jumpers as shown in [Modifying A Gotek](Modifying-A-Gotek).
 Connect the TestBed to the DUT using a straight ribbon cable. You can power
 the DUT from the TestBed using a Berg-Berg straight power cable.
 
-<a href="https://raw.githubusercontent.com/wiki/keirf/FF_TestBed/assets/pheader.jpg"><img align="right" width="30%" src="https://raw.githubusercontent.com/wiki/keirf/FF_TestBed/assets/pheader.jpg"></a>
+<a href="https://raw.githubusercontent.com/wiki/keirf/flashfloppy-testbed/assets/pheader.jpg"><img align="right" width="30%" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy-testbed/assets/pheader.jpg"></a>
 
 You will want to collect serial logs from the TestBed using a USB-TTL adapter,
 and this can also be used for powering the TestBed. Connect to the **5V**,
@@ -41,7 +41,7 @@ and this can also be used for powering the TestBed. Connect to the **5V**,
 
 ### Starting the Test
 
-<a href="https://raw.githubusercontent.com/wiki/keirf/FF_TestBed/assets/operation.jpg"><img width="30%" align="left" src="https://raw.githubusercontent.com/wiki/keirf/FF_TestBed/assets/operation.jpg"></a>
+<a href="https://raw.githubusercontent.com/wiki/keirf/flashfloppy-testbed/assets/operation.jpg"><img width="30%" align="left" src="https://raw.githubusercontent.com/wiki/keirf/flashfloppy-testbed/assets/operation.jpg"></a>
 
 Tests will now start as soon as the TestBed is powered on. You can collect
 serial output from the USB-TTL adapter at 3Mbaud.

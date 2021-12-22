@@ -12,4 +12,4 @@ to the FlashFloppy device under test.
 ### Developers
 - [Gotek Pin Reassigments](Gotek-Pin-Reassignments)
 
-[Downloads]: https://github.com/keirf/FlashFloppy/wiki/Downloads
+[Downloads]: https://github.com/keirf/flashfloppy/wiki/Downloads

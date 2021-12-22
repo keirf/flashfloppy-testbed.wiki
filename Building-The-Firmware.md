@@ -9,7 +9,7 @@ To install the prerequisites on Ubuntu:
 
 To build the firmware:
 ```
- # git clone https://github.com/keirf/FF_TestBed.git
- # cd FF_TestBed
+ # git clone https://github.com/keirf/flashfloppy-testbed.git
+ # cd flashfloppy-testbed
  # make
 ```
